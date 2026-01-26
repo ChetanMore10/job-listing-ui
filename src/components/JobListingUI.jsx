@@ -3,19 +3,40 @@ import { Search, MapPin, Briefcase, Building2, X, CheckCircle } from 'lucide-rea
 
 // Mock job data
 const MOCK_JOBS = [
-  { id: 1, title: "Frontend Intern", company: "Acme Corp", location: "Remote", type: "Internship" },
-  { id: 2, title: "Backend Developer", company: "Tech Solutions", location: "New York", type: "Full-time" },
-  { id: 3, title: "UI/UX Designer", company: "Creative Studio", location: "San Francisco", type: "Full-time" },
-  { id: 4, title: "Data Science Intern", company: "Analytics Inc", location: "Remote", type: "Internship" },
-  { id: 5, title: "Full Stack Developer", company: "StartupXYZ", location: "Austin", type: "Full-time" },
-  { id: 6, title: "Mobile App Developer", company: "App Masters", location: "Seattle", type: "Full-time" },
-  { id: 7, title: "DevOps Intern", company: "Cloud Systems", location: "Remote", type: "Internship" },
-  { id: 8, title: "Product Manager", company: "Innovation Labs", location: "Boston", type: "Full-time" },
-  { id: 9, title: "QA Engineer", company: "Quality First", location: "Chicago", type: "Full-time" },
-  { id: 10, title: "Marketing Intern", company: "Brand Builders", location: "Los Angeles", type: "Internship" },
-  { id: 11, title: "Software Engineer", company: "Tech Giants", location: "New York", type: "Full-time" },
-  { id: 12, title: "Content Writer Intern", company: "Media House", location: "Remote", type: "Internship" },
+  { id: 1, title: "Frontend Intern", company: "Tata Consultancy Services", location: "Remote", type: "Internship" },
+  { id: 2, title: "Backend Developer", company: "Infosys", location: "Bengaluru", type: "Full-time" },
+  { id: 3, title: "UI/UX Designer", company: "Zoho Corporation", location: "Chennai", type: "Full-time" },
+  { id: 4, title: "Data Science Intern", company: "Wipro", location: "Remote", type: "Internship" },
+  { id: 5, title: "Full Stack Developer", company: "Flipkart", location: "Bengaluru", type: "Full-time" },
+  { id: 6, title: "Mobile App Developer", company: "Paytm", location: "Noida", type: "Full-time" },
+  { id: 7, title: "DevOps Intern", company: "HCL Technologies", location: "Remote", type: "Internship" },
+  { id: 8, title: "Product Manager", company: "Reliance Jio", location: "Mumbai", type: "Full-time" },
+  { id: 9, title: "QA Engineer", company: "Tech Mahindra", location: "Pune", type: "Full-time" },
+  { id: 10, title: "Marketing Intern", company: "Byjus", location: "Bengaluru", type: "Internship" },
+
+  { id: 11, title: "Software Engineer", company: "Persistent Systems", location: "Pune", type: "Full-time" },
+  { id: 12, title: "Content Writer Intern", company: "Times Internet", location: "Remote", type: "Internship" },
+  { id: 13, title: "Cloud Engineer", company: "LTIMindtree", location: "Hyderabad", type: "Full-time" },
+  { id: 14, title: "AI/ML Intern", company: "Fractal Analytics", location: "Mumbai", type: "Internship" },
+  { id: 15, title: "Java Developer", company: "Cognizant", location: "Chennai", type: "Full-time" },
+  { id: 16, title: "React Developer", company: "Zensar Technologies", location: "Pune", type: "Full-time" },
+  { id: 17, title: "Business Analyst", company: "Accenture India", location: "Gurugram", type: "Full-time" },
+  { id: 18, title: "Cyber Security Intern", company: "Quick Heal", location: "Pune", type: "Internship" },
+  { id: 19, title: "Data Analyst", company: "Mu Sigma", location: "Bengaluru", type: "Full-time" },
+  { id: 20, title: "HR Intern", company: "ICICI Bank", location: "Mumbai", type: "Internship" },
+
+  { id: 21, title: "System Engineer", company: "Capgemini India", location: "Noida", type: "Full-time" },
+  { id: 22, title: "Android Developer", company: "Swiggy", location: "Bengaluru", type: "Full-time" },
+  { id: 23, title: "Technical Support Engineer", company: "Red Hat India", location: "Pune", type: "Full-time" },
+  { id: 24, title: "Digital Marketing Executive", company: "Zomato", location: "Gurugram", type: "Full-time" },
+  { id: 25, title: "Python Developer Intern", company: "Freshworks", location: "Chennai", type: "Internship" },
+  { id: 26, title: "DevOps Engineer", company: "PhonePe", location: "Bengaluru", type: "Full-time" },
+  { id: 27, title: "UI Developer", company: "Mindtree", location: "Bengaluru", type: "Full-time" },
+  { id: 28, title: "Operations Intern", company: "Ola", location: "Bengaluru", type: "Internship" },
+  { id: 29, title: "Software Tester", company: "TCS iON", location: "Mumbai", type: "Full-time" },
+  { id: 30, title: "MERN Stack Intern", company: "UpGrad", location: "Remote", type: "Internship" },
 ];
+
 
 const JobListingApp = () => {
   const [searchTerm, setSearchTerm] = useState('');
@@ -219,8 +240,8 @@ const JobListingApp = () => {
       {showSuccess && (
         <div className="fixed top-4 right-4 z-50 bg-green-50 border border-green-200 rounded-lg shadow-lg p-4 max-w-md">
           <div className="flex items-start">
-            <CheckCircle className="w-5 h-5 text-green-600 mt-0.5 mr-3 flex-shrink-0" />
-            <div>
+                <CheckCircle className="w-5 h-5 text-green-600 mt-0.5 mr-3 shrink-0" />
+                <div>
               <h3 className="font-semibold text-green-900">Application Submitted!</h3>
               <p className="text-sm text-green-700 mt-1">
                 Your application has been successfully submitted. We'll get back to you soon!
@@ -331,17 +352,17 @@ const JobListingApp = () => {
                 
                 <div className="space-y-2">
                   <div className="flex items-center text-gray-600">
-                    <Building2 className="w-4 h-4 mr-2 flex-shrink-0" />
+                    <Building2 className="w-4 h-4 mr-2 shrink-0" />
                     <span className="text-sm">{job.company}</span>
                   </div>
                   
                   <div className="flex items-center text-gray-600">
-                    <MapPin className="w-4 h-4 mr-2 flex-shrink-0" />
+                    <MapPin className="w-4 h-4 mr-2 shrink-0" />
                     <span className="text-sm">{job.location}</span>
                   </div>
                   
                   <div className="flex items-center text-gray-600">
-                    <Briefcase className="w-4 h-4 mr-2 flex-shrink-0" />
+                    <Briefcase className="w-4 h-4 mr-2 shrink-0" />
                     <span className={`text-sm px-2 py-1 rounded-full ${
                       job.type === 'Internship' 
                         ? 'bg-purple-100 text-purple-700' 
